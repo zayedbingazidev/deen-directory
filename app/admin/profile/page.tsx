@@ -5,6 +5,8 @@ import { Badge } from "@/components/ui/badge";
 import { ChangePasswordForm } from "@/components/admin/ChangePasswordForm";
 import { getRoleLabel } from "@/lib/utils";
 
+export const runtime = 'edge';
+
 export default async function ProfilePage() {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();

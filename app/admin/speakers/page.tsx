@@ -12,6 +12,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { AdminTableSearch } from "@/components/admin/AdminTableSearch";
 import { getStatusBadge, timeAgo, getSpeakerUrl } from "@/lib/utils";
 
+export const runtime = 'edge';
+
 interface PageProps {
   searchParams: Promise<{ search?: string; status?: string }>;
 }

@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { SpeakerForm } from "@/components/admin/SpeakerForm";
 
+export const runtime = 'edge';
+
 export default async function EditSpeakerPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const supabase = await createClient();

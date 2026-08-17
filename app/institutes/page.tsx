@@ -13,6 +13,8 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import type { Institute } from "@/lib/types/database";
 
+export const runtime = 'edge';
+
 export const metadata: Metadata = {
   title: "Islamic Institutes & Madrasahs in Bangladesh",
   description:

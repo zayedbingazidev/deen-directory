@@ -1,5 +1,7 @@
 import { SpeakerForm } from "@/components/admin/SpeakerForm";
 
+export const runtime = 'edge';
+
 export default function NewSpeakerPage() {
   return (
     <div className="max-w-3xl">

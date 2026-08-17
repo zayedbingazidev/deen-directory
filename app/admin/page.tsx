@@ -13,6 +13,8 @@ import { Badge } from "@/components/ui/badge";
 import { formatNumber, timeAgo } from "@/lib/utils";
 import Link from "next/link";
 
+export const runtime = 'edge';
+
 export default async function AdminDashboard() {
   const supabase = await createClient();
 

@@ -16,6 +16,8 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { getMosqueUrl } from "@/lib/utils";
 
+export const runtime = 'edge';
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }

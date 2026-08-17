@@ -11,6 +11,8 @@ import { DirectoryFilters } from "@/components/common/DirectoryFilters";
 import { MosqueGrid } from "@/components/mosques/MosqueGrid";
 import { PaginationControls } from "@/components/common/PaginationControls";
 
+export const runtime = 'edge';
+
 export const metadata: Metadata = {
   title: "Mosques in Bangladesh",
   description:

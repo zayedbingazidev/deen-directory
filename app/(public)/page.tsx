@@ -16,6 +16,8 @@ import { MosqueGrid } from "@/components/mosques/MosqueGrid";
 import { SpeakerGrid } from "@/components/speakers/SpeakerGrid";
 import type { DirectoryStats } from "@/lib/types/database";
 
+export const runtime = 'edge';
+
 // Fetch live counts from the database
 async function getStats(): Promise<DirectoryStats> {
   const supabase = await createClient();

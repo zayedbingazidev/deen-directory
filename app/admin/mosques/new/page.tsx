@@ -4,6 +4,8 @@
 
 import { MosqueForm } from "@/components/admin/MosqueForm";
 
+export const runtime = 'edge';
+
 export default function NewMosquePage() {
   return (
     <div className="max-w-3xl">

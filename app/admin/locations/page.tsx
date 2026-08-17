@@ -1,5 +1,7 @@
 import { LocationsManager } from "@/components/admin/LocationsManager";
 
+export const runtime = 'edge';
+
 export default function LocationsPage() {
   return (
     <div className="space-y-6">

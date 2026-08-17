@@ -8,6 +8,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { timeAgo } from "@/lib/utils";
 
+export const runtime = 'edge';
+
 const ACTION_COLORS: Record<string, string> = {
   created: "bg-emerald-100 text-emerald-700",
   updated: "bg-blue-100 text-blue-700",

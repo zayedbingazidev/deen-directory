@@ -13,6 +13,8 @@ import { AdminTableSearch } from "@/components/admin/AdminTableSearch";
 import { DeleteMosqueButton } from "@/components/admin/DeleteMosqueButton";
 import { getStatusBadge, getMosqueUrl, timeAgo } from "@/lib/utils";
 
+export const runtime = 'edge';
+
 interface PageProps {
   searchParams: Promise<{ search?: string; status?: string; page?: string }>;
 }

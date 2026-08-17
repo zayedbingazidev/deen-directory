@@ -6,6 +6,8 @@
 
 import { BulkImportClient } from "@/components/admin/BulkImportClient";
 
+export const runtime = 'edge';
+
 export default function ImportPage() {
   return (
     <div className="max-w-4xl space-y-6">
