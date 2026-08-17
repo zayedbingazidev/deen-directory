@@ -1,6 +1,5 @@
 import { InstituteForm } from "@/components/admin/InstituteForm";
 
-export const runtime = 'edge';
 
 export default function NewInstitutePage() {
   return (

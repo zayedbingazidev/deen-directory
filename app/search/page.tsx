@@ -8,7 +8,6 @@ import type { Metadata } from "next";
 import { createClient } from "@/lib/supabase/server";
 import { SearchResultsClient } from "@/components/search/SearchResultsClient";
 
-export const runtime = 'edge';
 
 interface PageProps {
   searchParams: Promise<{ q?: string; type?: string }>;

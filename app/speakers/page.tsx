@@ -12,7 +12,6 @@ import { Input } from "@/components/ui/input";
 import { getSpeakerUrl } from "@/lib/utils";
 import type { Speaker } from "@/lib/types/database";
 
-export const runtime = 'edge';
 
 export const metadata: Metadata = {
   title: "Islamic Speakers & Khateebs in Bangladesh",

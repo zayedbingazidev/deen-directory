@@ -1,6 +1,5 @@
 import { SpeakerForm } from "@/components/admin/SpeakerForm";
 
-export const runtime = 'edge';
 
 export default function NewSpeakerPage() {
   return (

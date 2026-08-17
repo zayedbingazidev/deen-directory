@@ -10,7 +10,6 @@ import { LoginForm } from "@/components/auth/LoginForm";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 
-export const runtime = 'edge';
 
 export const metadata: Metadata = {
   title: "Sign In",

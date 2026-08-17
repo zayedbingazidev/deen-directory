@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { InstituteForm } from "@/components/admin/InstituteForm";
 
-export const runtime = 'edge';
 
 export default async function EditInstitutePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

@@ -13,7 +13,6 @@ import { Badge } from "@/components/ui/badge";
 import { MosqueMap } from "@/components/maps/MosqueMap";
 import { PhotoGallery } from "@/components/common/PhotoGallery";
 
-export const runtime = 'edge';
 
 interface PageProps {
   params: Promise<{ division: string; district: string; slug: string }>;

@@ -108,4 +108,3 @@ export async function DELETE(_request: NextRequest, { params }: RouteParams) {
   return NextResponse.json({ success: true });
 }
 
-export const runtime = 'edge';

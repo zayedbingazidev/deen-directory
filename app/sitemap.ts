@@ -8,7 +8,6 @@ import type { MetadataRoute } from "next";
 import { createAdminClient } from "@/lib/supabase/server";
 
 export const dynamic = 'force-dynamic';
-export const runtime = 'edge';
 
 const BASE_URL =
   process.env.NEXT_PUBLIC_APP_URL ?? "https://deendirectory.com.bd";

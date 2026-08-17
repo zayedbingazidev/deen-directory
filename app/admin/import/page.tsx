@@ -6,7 +6,6 @@
 
 import { BulkImportClient } from "@/components/admin/BulkImportClient";
 
-export const runtime = 'edge';
 
 export default function ImportPage() {
   return (

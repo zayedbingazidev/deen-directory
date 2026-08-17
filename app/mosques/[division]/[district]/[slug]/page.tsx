@@ -18,7 +18,6 @@ import { MosqueMap } from "@/components/maps/MosqueMap";
 import { PhotoGallery } from "@/components/common/PhotoGallery";
 import { PRAYER_NAMES } from "@/lib/utils";
 
-export const runtime = 'edge';
 
 interface PageProps {
   params: Promise<{

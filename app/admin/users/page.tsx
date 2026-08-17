@@ -4,7 +4,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { InviteUserForm } from "@/components/admin/InviteUserForm";
 import { UsersTable, type UserRow } from "@/components/admin/UsersTable";
 
-export const runtime = 'edge';
 
 export default async function UsersPage() {
   const supabase = await createClient();

@@ -1,6 +1,5 @@
 import { LocationsManager } from "@/components/admin/LocationsManager";
 
-export const runtime = 'edge';
 
 export default function LocationsPage() {
   return (

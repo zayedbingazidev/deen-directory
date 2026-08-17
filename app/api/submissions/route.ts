@@ -46,4 +46,3 @@ export async function POST(request: NextRequest) {
   return NextResponse.json({ id: data.id }, { status: 201 });
 }
 
-export const runtime = 'edge';

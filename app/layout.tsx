@@ -3,7 +3,6 @@ import { ThemeProvider } from '@/components/common/ThemeProvider';
 import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 
-export const runtime = 'edge';
 
 export const metadata: Metadata = {
   metadataBase: new URL(

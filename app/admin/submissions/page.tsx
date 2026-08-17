@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { timeAgo } from "@/lib/utils";
 import { Eye } from "lucide-react";
 
-export const runtime = 'edge';
 
 interface PageProps {
   searchParams: Promise<{ status?: string }>;

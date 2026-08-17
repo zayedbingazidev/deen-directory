@@ -5,7 +5,6 @@ import { Badge } from "@/components/ui/badge";
 import { timeAgo } from "@/lib/utils";
 import { SubmissionPreview } from "@/components/admin/SubmissionPreview";
 
-export const runtime = 'edge';
 
 interface PageProps {
   params: Promise<{ id: string }>;

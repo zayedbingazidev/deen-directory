@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { ContributeForm } from "@/components/contribute/ContributeForm";
 
-export const runtime = 'edge';
 
 export const metadata: Metadata = {
   title: "Contribute — Add a Mosque or Institute",
