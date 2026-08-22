@@ -53,7 +53,7 @@ export async function SpeakerGrid({
                 src={speaker.photo_url}
                 alt={speaker.name}
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="80px"
               />
             ) : (

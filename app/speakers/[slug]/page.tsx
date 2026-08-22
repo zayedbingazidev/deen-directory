@@ -91,7 +91,7 @@ export default async function SpeakerDetailPage({ params }: PageProps) {
                   src={speaker.photo_url}
                   alt={speaker.name}
                   fill
-                  className="object-cover"
+                  className="object-contain"
                   priority
                   sizes="144px"
                 />
