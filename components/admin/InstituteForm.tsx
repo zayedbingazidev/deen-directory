@@ -49,6 +49,7 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
 
   const selectedDivisionId = watch("division_id");
   const selectedDistrictId = watch("district_id");
+  const selectedAreaId = watch("area_id");
 
   const { divisions } = useDivisions();
   const { districts } = useDistricts(divisions.find((d) => d.id === selectedDivisionId)?.slug);
@@ -147,7 +148,8 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
             <div className="space-y-1.5">
               <label className="text-sm font-medium">Division</label>
               <select {...register("division_id")}
-                onChange={(e) => { setValue("division_id", e.target.value || undefined); setValue("district_id", undefined); }}
+                value={selectedDivisionId ?? ""}
+                onChange={(e) => { setValue("division_id", e.target.value || undefined); setValue("district_id", undefined); setValue("area_id", undefined); }}
                 className="w-full h-10 rounded-lg border border-input bg-background px-3 text-sm">
                 <option value="">Select division</option>
                 {divisions.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
@@ -155,7 +157,9 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
             </div>
             <div className="space-y-1.5">
               <label className="text-sm font-medium">District</label>
-              <select {...register("district_id")} disabled={!selectedDivisionId}
+              <select {...register("district_id")}
+                value={selectedDistrictId ?? ""}
+                disabled={!selectedDivisionId}
                 onChange={(e) => { setValue("district_id", e.target.value || undefined); setValue("area_id", undefined); }}
                 className="w-full h-10 rounded-lg border border-input bg-background px-3 text-sm disabled:opacity-50">
                 <option value="">Select district</option>
@@ -164,7 +168,9 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
             </div>
             <div className="space-y-1.5">
               <label className="text-sm font-medium">Area</label>
-              <select {...register("area_id")} disabled={!selectedDistrictId}
+              <select {...register("area_id")}
+                value={selectedAreaId ?? ""}
+                disabled={!selectedDistrictId}
                 className="w-full h-10 rounded-lg border border-input bg-background px-3 text-sm disabled:opacity-50">
                 <option value="">Select area</option>
                 {areas.map((a) => <option key={a.id} value={a.id}>{a.name}</option>)}

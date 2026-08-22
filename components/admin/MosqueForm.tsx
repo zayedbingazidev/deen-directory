@@ -63,6 +63,7 @@ export function MosqueForm({ mosque }: MosqueFormProps) {
 
   const selectedDivisionId = watch("division_id");
   const selectedDistrictId = watch("district_id");
+  const selectedAreaId = watch("area_id");
   const nameValue = watch("name");
 
   const { divisions } = useDivisions();
@@ -212,6 +213,7 @@ export function MosqueForm({ mosque }: MosqueFormProps) {
               <label className="text-sm font-medium">Division</label>
               <select
                 {...register("division_id")}
+                value={selectedDivisionId ?? ""}
                 onChange={(e) => {
                   setValue("division_id", e.target.value || undefined);
                   setValue("district_id", undefined);
@@ -232,6 +234,7 @@ export function MosqueForm({ mosque }: MosqueFormProps) {
               <label className="text-sm font-medium">District</label>
               <select
                 {...register("district_id")}
+                value={selectedDistrictId ?? ""}
                 disabled={!selectedDivisionId}
                 onChange={(e) => {
                   setValue("district_id", e.target.value || undefined);
@@ -252,6 +255,7 @@ export function MosqueForm({ mosque }: MosqueFormProps) {
               <label className="text-sm font-medium">Area / Thana</label>
               <select
                 {...register("area_id")}
+                value={selectedAreaId ?? ""}
                 disabled={!selectedDistrictId}
                 className="w-full h-10 rounded-lg border border-input bg-background px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
               >
