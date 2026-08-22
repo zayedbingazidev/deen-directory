@@ -198,6 +198,22 @@ export function ContributeForm() {
               <p className="text-xs text-muted-foreground mt-1">Separate multiple topics with commas</p>
             </div>
           )}
+
+          {entityType === "speaker" && (
+            <div>
+              <label className="text-sm font-medium mb-1.5 block">Photo URL</label>
+              <Input name="photo_url" type="url" placeholder="https://example.com/speaker-photo.jpg" />
+              <p className="text-xs text-muted-foreground mt-1">Paste a direct link to the speaker&apos;s photo</p>
+            </div>
+          )}
+
+          {entityType !== "speaker" && (
+            <div>
+              <label className="text-sm font-medium mb-1.5 block">Cover image URL</label>
+              <Input name="cover_image_url" type="url" placeholder="https://example.com/image.jpg" />
+              <p className="text-xs text-muted-foreground mt-1">Paste a direct link to an image (JPEG, PNG, WebP)</p>
+            </div>
+          )}
         </CardContent>
       </Card>
 
