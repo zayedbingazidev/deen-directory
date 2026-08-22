@@ -71,12 +71,11 @@ export async function POST(request: NextRequest, { params }: RouteParams) {
       expertise_text: undefined,
     };
 
-    // Handle speaker expertise_text → tags array
-    if (entity_type === "speaker" && proposed_data.expertise_text) {
-      insertPayload.tags = String(proposed_data.expertise_text)
-        .split(",")
-        .map((t: string) => t.trim())
-        .filter(Boolean);
+    // Handle speaker expertise_text → expertise array
+    if (entity_type === "speaker") {
+      insertPayload.expertise = proposed_data.expertise_text
+        ? String(proposed_data.expertise_text).split(",").map((t: string) => t.trim()).filter(Boolean)
+        : [];
     }
 
     // Clean up undefined keys

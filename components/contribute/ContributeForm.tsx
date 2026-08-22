@@ -163,7 +163,7 @@ export function ContributeForm() {
               placeholder={
                 entityType === "mosque" ? "e.g. Baitul Mukarram National Mosque" :
                 entityType === "institute" ? "e.g. Darul Uloom Waqf" :
-                "e.g. Sheikh Ahmadullah"
+                "e.g. Sheikh Abu Bakr"
               }
             />
           </div>
