@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: '%s | Deen Directory Bangladesh',
   },
   description:
-    'The most comprehensive Islamic directory in Bangladesh. Find mosques, institutes, madrasahs, Islamic centers, speakers, and classes near you.',
+    'A comprehensive Islamic directory in Bangladesh. Find mosques, institutes, madrasahs, Islamic centers, speakers, and classes in Bangladesh.',
   keywords: [
     'Bangladesh mosque',
     'Islamic institute Bangladesh',
