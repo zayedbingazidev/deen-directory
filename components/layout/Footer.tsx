@@ -18,8 +18,8 @@ export function Footer() {
               <span className="text-gradient">Deen Directory</span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              The most comprehensive Islamic directory in Bangladesh. Find mosques,
-              institutes, and speakers near you.
+              A comprehensive Islamic directory in Bangladesh. Find mosques,
+              institutes, and speakers in Bangladesh.
             </p>
           </div>
 

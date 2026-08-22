@@ -79,14 +79,14 @@ export default async function Homepage() {
             {/* Tagline */}
             <div className="inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5 text-sm mb-6">
               <Star className="h-3.5 w-3.5 text-amber-400 fill-amber-400" />
-              <span>Bangladesh&apos;s Most Comprehensive Islamic Directory</span>
+              <span>A Comprehensive Islamic Directory in Bangladesh</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6">
               Find Mosques, Institutes
               <span className="block text-emerald-300 mt-1">
-                & Speakers Near You
+                & Speakers In Bangladesh
               </span>
             </h1>
 
@@ -230,7 +230,7 @@ export default async function Homepage() {
                 Speakers &amp; Khateebs
               </h2>
               <p className="text-muted-foreground mt-1">
-                Find scholars and speakers giving lectures near you
+                Find scholars and speakers giving lectures in Bangladesh
               </p>
             </div>
             <Link href="/speakers">
