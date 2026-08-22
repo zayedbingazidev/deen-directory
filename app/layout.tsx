@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     siteName: 'Deen Directory Bangladesh',
     title: 'Deen Directory Bangladesh — Islamic Directory',
     description:
-      'The most comprehensive Islamic directory in Bangladesh. Find mosques, institutes, and speakers.',
+      'A comprehensive Islamic directory in Bangladesh. Find mosques, institutes, and speakers.',
     images: [
       {
         url: '/og-image.png',
