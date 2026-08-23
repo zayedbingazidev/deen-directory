@@ -6,13 +6,14 @@
 
 import { Suspense } from "react";
 import Link from "next/link";
-import { MapPin, Users, GraduationCap, ArrowRight, Star } from "lucide-react";
+import { MapPin, Users, ArrowRight, Star } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { HomepageSearch } from "@/components/search/HomepageSearch";
 import { StatsBar } from "@/components/common/StatsBar";
 import { MosqueGrid } from "@/components/mosques/MosqueGrid";
+import { InstituteGrid } from "@/components/institutes/InstituteGrid";
 import { SpeakerGrid } from "@/components/speakers/SpeakerGrid";
 import type { DirectoryStats } from "@/lib/types/database";
 
@@ -196,26 +197,9 @@ export default async function Homepage() {
             </Link>
           </div>
 
-          {/* Institute quick-filter cards */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            {[
-              { type: "madrasah", label: "Madrasahs" },
-              { type: "hifz_center", label: "Hifz Centers" },
-              { type: "university", label: "Universities" },
-              { type: "online", label: "Online" },
-            ].map(({ type, label }) => (
-              <Link key={type} href={`/institutes?type=${type}`}>
-                <Card className="card-hover cursor-pointer">
-                  <CardContent className="p-4 flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                      <GraduationCap className="h-5 w-5 text-primary" />
-                    </div>
-                    <span className="font-medium text-sm">{label}</span>
-                  </CardContent>
-                </Card>
-              </Link>
-            ))}
-          </div>
+          <Suspense fallback={<InstituteGridSkeleton />}>
+            <InstituteGrid limit={6} status="published" />
+          </Suspense>
         </div>
       </section>
 
@@ -317,6 +301,23 @@ export default async function Homepage() {
 
 // Skeleton loaders shown while data loads
 function MosqueGridSkeleton() {
+  return (
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {Array.from({ length: 6 }).map((_, i) => (
+        <div key={i} className="rounded-xl border bg-card overflow-hidden">
+          <div className="skeleton h-48 w-full" />
+          <div className="p-5 space-y-3">
+            <div className="skeleton h-5 w-3/4" />
+            <div className="skeleton h-4 w-1/2" />
+            <div className="skeleton h-4 w-full" />
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function InstituteGridSkeleton() {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {Array.from({ length: 6 }).map((_, i) => (
