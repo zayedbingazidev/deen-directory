@@ -97,6 +97,7 @@ export interface Mosque {
   email: string | null;
   website: string | null;
   facebook: string | null;
+  instagram: string | null;
   youtube: string | null;
   social_links: Record<string, string>;
   cover_image_url: string | null;
@@ -164,6 +165,7 @@ export interface Institute {
   email: string | null;
   website: string | null;
   facebook: string | null;
+  instagram: string | null;
   social_links: Record<string, string>;
   cover_image_url: string | null;
   status: ContentStatus;
@@ -206,6 +208,7 @@ export interface Speaker {
   organisations: string[];
   website: string | null;
   facebook: string | null;
+  instagram: string | null;
   youtube: string | null;
   social_links: Record<string, string>;
   status: ContentStatus;
