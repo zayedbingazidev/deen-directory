@@ -40,6 +40,7 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
         email: institute?.email ?? "",
         website: institute?.website ?? "",
         facebook: institute?.facebook ?? "",
+        instagram: (institute as Record<string, unknown>)?.instagram as string ?? "",
         twitter: (institute as Record<string, unknown>)?.twitter as string ?? "",
         youtube: (institute as Record<string, unknown>)?.youtube as string ?? "",
         cover_image_url: institute?.cover_image_url ?? "",
@@ -112,6 +113,7 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
                 <option value="hifz_center">Hifz Center</option>
                 <option value="language_school">Language School</option>
                 <option value="online">Online</option>
+                <option value="dawah_center">Dawah Center</option>
                 <option value="other">Other</option>
               </select>
             </div>
@@ -216,6 +218,10 @@ export function InstituteForm({ institute }: { institute?: Partial<Institute> })
           <div className="space-y-1.5">
             <label className="text-sm font-medium">Facebook Page</label>
             <Input type="url" {...register("facebook")} placeholder="https://facebook.com/..." />
+          </div>
+          <div className="space-y-1.5">
+            <label className="text-sm font-medium">Instagram</label>
+            <Input type="url" {...register("instagram")} placeholder="https://instagram.com/..." />
           </div>
           <div className="space-y-1.5">
             <label className="text-sm font-medium">Twitter / X</label>

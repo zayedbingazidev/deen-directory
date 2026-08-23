@@ -54,6 +54,7 @@ export function MosqueForm({ mosque }: MosqueFormProps) {
       email: mosque?.email ?? "",
       website: mosque?.website ?? "",
       facebook: mosque?.facebook ?? "",
+      instagram: (mosque as Record<string, unknown>)?.instagram as string ?? "",
       twitter: (mosque as Record<string, unknown>)?.twitter as string ?? "",
       youtube: mosque?.youtube ?? "",
       cover_image_url: mosque?.cover_image_url ?? "",
@@ -350,6 +351,14 @@ export function MosqueForm({ mosque }: MosqueFormProps) {
                 type="url"
                 {...register("facebook")}
                 placeholder="https://facebook.com/mosquepage"
+              />
+            </div>
+            <div className="space-y-1.5">
+              <label className="text-sm font-medium">Instagram</label>
+              <Input
+                type="url"
+                {...register("instagram")}
+                placeholder="https://instagram.com/mosquepage"
               />
             </div>
             <div className="space-y-1.5">

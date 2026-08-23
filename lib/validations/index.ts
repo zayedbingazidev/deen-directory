@@ -49,6 +49,7 @@ export const MosqueFormSchema = z.object({
   email: z.string().email().optional().nullable().or(z.literal('')),
   website: z.string().url().optional().nullable().or(z.literal('')),
   facebook: z.string().url().optional().nullable().or(z.literal('')),
+  instagram: z.string().url().optional().nullable().or(z.literal('')),
   twitter: z.string().url().optional().nullable().or(z.literal('')),
   youtube: z.string().url().optional().nullable().or(z.literal('')),
 
@@ -82,7 +83,7 @@ export const InstituteFormSchema = z.object({
   name_bn: z.string().max(200).optional().nullable(),
   description: z.string().max(5000).optional().nullable(),
   institute_type: z.enum([
-    'madrasah', 'university', 'hifz_center', 'language_school', 'online', 'other',
+    'madrasah', 'university', 'hifz_center', 'language_school', 'online', 'dawah_center', 'other',
   ]).default('other'),
   established_year: z
     .number()
@@ -106,6 +107,7 @@ export const InstituteFormSchema = z.object({
   email: z.string().email().optional().nullable().or(z.literal('')),
   website: z.string().url().optional().nullable().or(z.literal('')),
   facebook: z.string().url().optional().nullable().or(z.literal('')),
+  instagram: z.string().url().optional().nullable().or(z.literal('')),
   twitter: z.string().url().optional().nullable().or(z.literal('')),
   youtube: z.string().url().optional().nullable().or(z.literal('')),
 
@@ -133,6 +135,7 @@ export const SpeakerFormSchema = z.object({
   email: z.string().email().optional().nullable().or(z.literal('')),
   website: z.string().url().optional().nullable().or(z.literal('')),
   facebook: z.string().url().optional().nullable().or(z.literal('')),
+  instagram: z.string().url().optional().nullable().or(z.literal('')),
   twitter: z.string().url().optional().nullable().or(z.literal('')),
   youtube: z.string().url().optional().nullable().or(z.literal('')),
 

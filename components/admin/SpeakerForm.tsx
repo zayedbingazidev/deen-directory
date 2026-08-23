@@ -46,6 +46,7 @@ export function SpeakerForm({ speaker }: SpeakerFormProps) {
       email: (speaker as Record<string, unknown>)?.email as string ?? "",
       website: speaker?.website ?? "",
       facebook: speaker?.facebook ?? "",
+      instagram: (speaker as Record<string, unknown>)?.instagram as string ?? "",
       twitter: (speaker as Record<string, unknown>)?.twitter as string ?? "",
       youtube: speaker?.youtube ?? "",
       photo_url: speaker?.photo_url ?? "",
@@ -259,6 +260,10 @@ export function SpeakerForm({ speaker }: SpeakerFormProps) {
           <div className="space-y-1.5">
             <label className="text-sm font-medium">Facebook</label>
             <Input type="url" {...register("facebook")} placeholder="https://facebook.com/..." />
+          </div>
+          <div className="space-y-1.5">
+            <label className="text-sm font-medium">Instagram</label>
+            <Input type="url" {...register("instagram")} placeholder="https://instagram.com/..." />
           </div>
           <div className="space-y-1.5">
             <label className="text-sm font-medium">Twitter / X</label>

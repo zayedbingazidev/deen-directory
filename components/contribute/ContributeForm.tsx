@@ -17,6 +17,7 @@ const INSTITUTE_TYPES = [
   { value: "university", label: "University / College" },
   { value: "language_school", label: "Language School" },
   { value: "online", label: "Online Institute" },
+  { value: "dawah_center", label: "Dawah Center" },
   { value: "other", label: "Other" },
 ];
 
@@ -318,6 +319,10 @@ export function ContributeForm() {
             <div>
               <label className="text-sm font-medium mb-1.5 block">Facebook page</label>
               <Input name="facebook" type="url" placeholder="https://facebook.com/..." />
+            </div>
+            <div>
+              <label className="text-sm font-medium mb-1.5 block">Instagram</label>
+              <Input name="instagram" type="url" placeholder="https://instagram.com/..." />
             </div>
             <div>
               <label className="text-sm font-medium mb-1.5 block">Twitter / X</label>

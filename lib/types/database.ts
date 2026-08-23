@@ -7,7 +7,7 @@
 
 export type ContentStatus = 'draft' | 'pending_review' | 'published' | 'archived';
 export type UserRole = 'super_admin' | 'admin' | 'editor' | 'contributor';
-export type InstituteType = 'madrasah' | 'university' | 'hifz_center' | 'language_school' | 'online' | 'other';
+export type InstituteType = 'madrasah' | 'university' | 'hifz_center' | 'language_school' | 'online' | 'dawah_center' | 'other';
 export type EntityType = 'mosque' | 'institute' | 'speaker' | 'class' | 'event' | 'user' | 'submission';
 export type LogAction = 'created' | 'updated' | 'deleted' | 'published' | 'archived' | 'approved' | 'rejected' | 'imported' | 'role_assigned' | 'role_removed' | 'login' | 'logout';
 export type SubmissionStatus = 'pending' | 'approved' | 'rejected' | 'needs_revision';
